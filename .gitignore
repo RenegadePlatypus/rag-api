@@ -1,0 +1,4 @@
+ollama_test.py
+*.env
+venv
+**./__pycache__/
